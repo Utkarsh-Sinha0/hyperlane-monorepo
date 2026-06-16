@@ -1,3 +1,15 @@
+## [2.3.0] - 2026-06-16
+
+* chore: jun 5 deprecations (21 chains) (#8860)
+* feat: apr 6 deprecations (#8518)
+* feat: deploy to seismictestnet (#8852)
+* feat: faster polling for validator signatures (#8843)
+* feat: index same chain ccr swaps (#8796)
+* feat: relayer api (#8364)
+* fix: relay api gas payments (#8690)
+* fix: retry ICA reveal messages when commit is not yet confirmed (#8836)
+* refactor(evm): remove evm tron techstack (#8408)
+
 ## [2.1.0] - 2026-03-04
 
 * chore: enable modetestnet again (#8057)
